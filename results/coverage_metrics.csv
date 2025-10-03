@@ -1,0 +1,11 @@
+Instance,Config,Algorithm_A,Algorithm_B,"C(A,B)","C(B,A)"
+A-n32-k5,p100_g300,nsga2,spea2,0.9737,0.7215
+A-n32-k5,p40_g20,nsga2,spea2,0.5,0.0
+A-n32-k5,p60_g150,nsga2,spea2,0.9565,0.8415
+A-n32-k5,p80_g200,nsga2,spea2,0.9868,0.8904
+B-n78-k10,p100_g300,nsga2,spea2,0.7342,1.0
+B-n78-k10,p60_g150,nsga2,spea2,1.0,0.7759
+B-n78-k10,p80_g200,nsga2,spea2,0.8621,1.0
+X-n101-k25,p100_g300,nsga2,spea2,0.8916,0.9595
+X-n101-k25,p60_g150,nsga2,spea2,0.7949,1.0
+X-n101-k25,p80_g200,nsga2,spea2,0.8732,0.9375
